@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/augustprice/Desktop/GPA Calculator/build/Build/Products/Release/GPAcalc.app/Contents/MacOS/GPAcalc'
+relocations:     []
+...

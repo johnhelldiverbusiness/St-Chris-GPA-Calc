@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GPAcalc-primary.dia",
+    "emit-module-dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GPAcalc-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GPAcalc-primary-emit-module.dia",
+    "pch" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GPAcalc-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GPAcalc-primary.swiftdeps"
+  },
+  "/Users/augustprice/Desktop/GPA Calculator/GPA Calculator/ContentView.swift" : {
+    "const-values" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/augustprice/Desktop/GPA Calculator/build/Build/Intermediates.noindex/GPAcalc.build/Debug/GPAcalc.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

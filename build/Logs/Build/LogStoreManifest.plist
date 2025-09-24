@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>11</integer>
+	<key>logs</key>
+	<dict>
+		<key>436569DB-0043-402A-B676-F6DE35CAB6CD</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>436569DB-0043-402A-B676-F6DE35CAB6CD.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GPAcalc project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GPA Calculator</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>780429273.51204801</real>
+			<key>timeStoppedRecording</key>
+			<real>780429274.56919098</real>
+			<key>title</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>436569DB-0043-402A-B676-F6DE35CAB6CD</string>
+		</dict>
+		<key>5A2819B3-8F1A-4370-950B-9EFFABB13272</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>5A2819B3-8F1A-4370-950B-9EFFABB13272.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GPAcalc project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GPA Calculator</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>780429234.48080695</real>
+			<key>timeStoppedRecording</key>
+			<real>780429242.90130103</real>
+			<key>title</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>5A2819B3-8F1A-4370-950B-9EFFABB13272</string>
+		</dict>
+		<key>65EAF3F7-0E73-4178-81FC-DE86898E704B</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>65EAF3F7-0E73-4178-81FC-DE86898E704B.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GPAcalc project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GPA Calculator</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>780429221.26494896</real>
+			<key>timeStoppedRecording</key>
+			<real>780429221.95408702</real>
+			<key>title</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>65EAF3F7-0E73-4178-81FC-DE86898E704B</string>
+		</dict>
+		<key>CC6D8F41-979C-4603-9592-104D36B2D427</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>CC6D8F41-979C-4603-9592-104D36B2D427.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>E</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>1</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>GPAcalc project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>GPA Calculator</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Release</string>
+			<key>timeStartedRecording</key>
+			<real>780429123.927706</real>
+			<key>timeStoppedRecording</key>
+			<real>780429135.01733696</real>
+			<key>title</key>
+			<string>Building project GPAcalc with scheme GPA Calculator and configuration Release</string>
+			<key>uniqueIdentifier</key>
+			<string>CC6D8F41-979C-4603-9592-104D36B2D427</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

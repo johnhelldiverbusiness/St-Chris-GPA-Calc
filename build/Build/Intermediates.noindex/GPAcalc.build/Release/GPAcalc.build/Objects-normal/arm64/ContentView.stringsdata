@@ -1,0 +1,184 @@
+{
+  "source": "/Users/augustprice/Desktop/GPA Calculator/GPA Calculator/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "GPA Calculator",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 110
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter Your Information",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 173
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 186
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter Letter Grades",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 199
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 225
+        }
+      },
+      {
+        "comment": "",
+        "key": "Class %lld:",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 208
+        }
+      },
+      {
+        "comment": "",
+        "key": "Grade (A, B+, etc.)",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 211
+        }
+      },
+      {
+        "comment": "",
+        "key": "Honors",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 215
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your Results",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 242
+        }
+      },
+      {
+        "comment": "",
+        "key": "⚠️ Heads up!",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 257
+        }
+      },
+      {
+        "comment": "",
+        "key": "Your GPA is below 3.2 on the 4-point scale. Start searching what colleges you can get into and make a study plan to raise your chances.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 260
+        }
+      },
+      {
+        "comment": "",
+        "key": "Credits",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 288
+        }
+      },
+      {
+        "comment": "",
+        "key": "Copyright © August Price 2025.\nAll Rights Reserved.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 291
+        }
+      },
+      {
+        "comment": "",
+        "key": "X",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 284
+        }
+      },
+      {
+        "comment": "",
+        "key": "Enter value",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 308
+        }
+      },
+      {
+        "comment": "",
+        "key": "Background",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 439
+        }
+      },
+      {
+        "comment": "",
+        "key": "Choose Background Image...",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 440
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clear Background",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 445
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 472
+        }
+      },
+      {
+        "comment": "",
+        "key": "Toggle Alternate Grade Input Mode",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 473
+        }
+      },
+      {
+        "comment": "",
+        "key": "Credits",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 476
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reset App",
+        "location": {
+          "startingColumn": 20,
+          "startingLine": 479
+        }
+      }
+    ]
+  },
+  "version": 1
+}
